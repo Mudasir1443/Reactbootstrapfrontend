@@ -1,0 +1,743 @@
+.saima-parking-page {
+    background: #f8fafc;
+    color: #1e293b;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    padding-top: 80px;
+}
+
+/* Hero Section */
+.saima-parking-hero {
+    background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+    padding: 60px 0 0;
+}
+
+.saima-parking-hero-content {
+    text-align: center;
+    max-width: 1000px;
+    margin: 0 auto 3rem;
+}
+
+.saima-parking-title {
+    font-size: 3.5rem;
+    font-weight: 800;
+    margin-bottom: 1.5rem;
+    color: #1e293b;
+    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.saima-parking-subtitle {
+    font-size: 1.3rem;
+    color: #475569;
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 0 auto 3rem;
+}
+
+/* Real-time Availability */
+.saima-realtime-availability {
+    margin: 3rem auto;
+    max-width: 600px;
+}
+
+.saima-availability-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(37, 99, 235, 0.15);
+    border: 1px solid #e2e8f0;
+}
+
+.saima-availability-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.saima-availability-header h3 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #1e293b;
+    margin: 0;
+}
+
+.saima-updated {
+    color: #64748b;
+    font-size: 0.9rem;
+}
+
+.saima-availability-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.saima-availability-stat {
+    text-align: center;
+}
+
+.saima-stat-value {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #2563eb;
+    margin-bottom: 0.5rem;
+}
+
+.saima-stat-label {
+    color: #64748b;
+    font-weight: 500;
+}
+
+.saima-parking-actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 2rem;
+}
+
+.saima-parking-hero-image {
+    border-radius: 20px 20px 0 0;
+    overflow: hidden;
+    max-width: 1200px;
+    margin: 0 auto;
+    box-shadow: 0 20px 40px rgba(37, 99, 235, 0.15);
+}
+
+.saima-parking-hero-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+/* Section Header */
+.saima-section-header {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.saima-section-header h2 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: #1e293b;
+}
+
+.saima-section-header p {
+    font-size: 1.2rem;
+    color: #64748b;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Vehicle Selector */
+.saima-vehicle-selector {
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    margin-bottom: 3rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.saima-vehicle-selector h3 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: #1e293b;
+}
+
+.saima-vehicle-options {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.saima-vehicle-option {
+    padding: 1rem 1.5rem;
+    border: 2px solid #e2e8f0;
+    border-radius: 10px;
+    background: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.saima-vehicle-option:hover {
+    border-color: #2563eb;
+}
+
+.saima-vehicle-option.active {
+    background: #2563eb;
+    color: white;
+    border-color: #2563eb;
+}
+
+/* Parking Zones */
+.saima-parking-zones {
+    padding: 100px 0;
+    background: white;
+}
+
+.saima-parking-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 2rem;
+}
+
+.saima-parking-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    border: 2px solid #e2e8f0;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.saima-parking-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(37, 99, 235, 0.15);
+}
+
+.saima-parking-card.selected {
+    border-color: #2563eb;
+    box-shadow: 0 15px 40px rgba(37, 99, 235, 0.2);
+}
+
+.saima-parking-image {
+    position: relative;
+    height: 200px;
+    overflow: hidden;
+}
+
+.saima-parking-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.saima-parking-badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+}
+
+.saima-parking-badge span {
+    background: #2563eb;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 15px;
+    font-weight: 600;
+    font-size: 0.8rem;
+}
+
+.saima-availability-badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: rgba(255, 255, 255, 0.9);
+    color: #1e293b;
+    padding: 6px 12px;
+    border-radius: 15px;
+    font-weight: 600;
+    font-size: 0.8rem;
+}
+
+.saima-parking-info {
+    padding: 1.5rem;
+}
+
+.saima-parking-info h3 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: #1e293b;
+}
+
+.saima-parking-info p {
+    color: #64748b;
+    margin-bottom: 1rem;
+    line-height: 1.5;
+}
+
+.saima-parking-details {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.saima-parking-floor,
+.saima-parking-distance {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #475569;
+    font-size: 0.9rem;
+}
+
+/* Availability Bar */
+.saima-availability-bar {
+    margin-bottom: 1rem;
+}
+
+.saima-availability-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+    color: #64748b;
+}
+
+.saima-availability-progress {
+    height: 8px;
+    background: #e2e8f0;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.saima-availability-fill {
+    height: 100%;
+    border-radius: 4px;
+    transition: width 0.3s ease;
+}
+
+.saima-parking-features {
+    margin-bottom: 1.5rem;
+}
+
+.saima-parking-features strong {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #1e293b;
+}
+
+.saima-features-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.saima-feature-tag {
+    background: #f1f5f9;
+    color: #475569;
+    padding: 4px 8px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    border: 1px solid #e2e8f0;
+}
+
+.saima-parking-actions {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.saima-parking-actions .saima-btn {
+    flex: 1;
+    justify-content: center;
+    padding: 10px 16px;
+    font-size: 0.9rem;
+}
+
+/* Buttons */
+.saima-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 24px;
+    border-radius: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 0.95rem;
+}
+
+.saima-btn-primary {
+    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+    color: white;
+    box-shadow: 0 4px 15px rgba(37, 99, 235, 0.3);
+}
+
+.saima-btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(37, 99, 235, 0.4);
+}
+
+.saima-btn-secondary {
+    background: white;
+    color: #2563eb;
+    border: 2px solid #2563eb;
+}
+
+.saima-btn-secondary:hover {
+    background: #2563eb;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.saima-btn-outline {
+    background: transparent;
+    color: #2563eb;
+    border: 2px solid #cbd5e1;
+}
+
+.saima-btn-outline:hover {
+    border-color: #2563eb;
+    background: rgba(37, 99, 235, 0.05);
+}
+
+/* Parking Rates */
+.saima-parking-rates {
+    padding: 100px 0;
+    background: #f8fafc;
+}
+
+.saima-rates-table {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
+}
+
+.saima-rates-header {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr 1fr 1fr;
+    background: #2563eb;
+    color: white;
+    font-weight: 600;
+    padding: 1.5rem;
+}
+
+.saima-rate-row {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr 1fr 1fr;
+    padding: 1.5rem;
+    border-bottom: 1px solid #e2e8f0;
+    align-items: center;
+}
+
+.saima-rate-row:last-child {
+    border-bottom: none;
+}
+
+.saima-vehicle-type {
+    font-weight: 600;
+    color: #1e293b;
+}
+
+.saima-rate-price {
+    color: #475569;
+    font-weight: 500;
+}
+
+.saima-parking-note {
+    background: #fef3c7;
+    border: 1px solid #f59e0b;
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-align: center;
+}
+
+.saima-parking-note p {
+    margin: 0;
+    color: #92400e;
+}
+
+/* Parking Features */
+.saima-parking-features-section {
+    padding: 100px 0;
+    background: white;
+}
+
+.saima-features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.saima-feature-card {
+    background: white;
+    padding: 3rem 2rem;
+    border-radius: 20px;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.saima-feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(37, 99, 235, 0.1);
+    border-color: #2563eb;
+}
+
+.saima-feature-icon {
+    font-size: 3rem;
+    margin-bottom: 1.5rem;
+}
+
+.saima-feature-card h3 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: #1e293b;
+}
+
+.saima-feature-card p {
+    color: #64748b;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Parking Tips */
+.saima-parking-tips {
+    padding: 100px 0;
+    background: #f8fafc;
+}
+
+.saima-tips-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+.saima-tip-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e2e8f0;
+}
+
+.saima-tip-icon {
+    font-size: 1.5rem;
+    margin-top: 0.25rem;
+}
+
+.saima-tip-card p {
+    margin: 0;
+    color: #475569;
+    line-height: 1.5;
+}
+
+/* Parking Services */
+.saima-parking-services {
+    padding: 100px 0;
+    background: white;
+}
+
+.saima-services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.saima-service-card {
+    background: white;
+    padding: 2.5rem 2rem;
+    border-radius: 20px;
+    text-align: center;
+    border: 2px solid #e2e8f0;
+    transition: all 0.3s ease;
+}
+
+.saima-service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(37, 99, 235, 0.1);
+    border-color: #2563eb;
+}
+
+.saima-service-icon {
+    font-size: 3rem;
+    margin-bottom: 1.5rem;
+}
+
+.saima-service-card h3 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: #1e293b;
+}
+
+.saima-service-card p {
+    color: #64748b;
+    margin-bottom: 1.5rem;
+    line-height: 1.5;
+}
+
+.saima-service-price {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #2563eb;
+    margin-bottom: 1.5rem;
+}
+
+/* CTA Section */
+.saima-parking-cta {
+    padding: 100px 0;
+    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+    color: white;
+    text-align: center;
+}
+
+.saima-parking-cta-content h2 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: white;
+}
+
+.saima-parking-cta-content p {
+    font-size: 1.3rem;
+    margin-bottom: 2.5rem;
+    opacity: 0.9;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.6;
+}
+
+.saima-parking-cta-actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.saima-parking-cta-actions .saima-btn-primary {
+    background: white;
+    color: #2563eb;
+    box-shadow: 0 4px 15px rgba(255, 255, 255, 0.3);
+}
+
+.saima-parking-cta-actions .saima-btn-primary:hover {
+     background: linear-gradient(135deg, #2853b1 0%, #a2a39d 100%);
+    color: rgb(254, 254, 255);
+    box-shadow: 0 6px 20px rgba(16, 185, 129, 0.4);
+}
+
+.saima-parking-cta-actions .saima-btn-secondary {
+    background: transparent;
+    color: white;
+    border: 2px solid white;
+}
+
+.saima-parking-cta-actions .saima-btn-secondary:hover {
+    background: white;
+    color: #2563eb;
+    transform: translateY(-2px);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .saima-parking-title {
+        font-size: 2.5rem;
+    }
+
+    .saima-parking-subtitle {
+        font-size: 1.1rem;
+        padding: 0 1rem;
+    }
+
+    .saima-availability-header {
+        flex-direction: column;
+        gap: 0.5rem;
+        text-align: center;
+    }
+
+    .saima-availability-stats {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .saima-section-header h2 {
+        font-size: 2.2rem;
+    }
+
+    .saima-parking-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .saima-rates-header,
+    .saima-rate-row {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+        text-align: center;
+    }
+
+    .saima-features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .saima-tips-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .saima-services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .saima-parking-actions {
+        flex-direction: column;
+    }
+
+    .saima-parking-cta-actions {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .saima-parking-cta-content h2 {
+        font-size: 2.2rem;
+    }
+
+    .saima-parking-cta-content p {
+        font-size: 1.1rem;
+        padding: 0 1rem;
+    }
+
+    .saima-vehicle-options {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 480px) {
+    .saima-parking-title {
+        font-size: 2rem;
+    }
+
+    .saima-stat-value {
+        font-size: 2rem;
+    }
+
+    .saima-section-header h2 {
+        font-size: 1.8rem;
+    }
+
+    .saima-parking-info {
+        padding: 1rem;
+    }
+
+    .saima-feature-card {
+        padding: 2rem 1.5rem;
+    }
+
+    .saima-service-card {
+        padding: 2rem 1.5rem;
+    }
+}
+
+/* Utility Classes */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}

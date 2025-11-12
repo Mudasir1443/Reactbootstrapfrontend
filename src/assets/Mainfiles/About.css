@@ -1,0 +1,596 @@
+ 
+                .saima-about-page {
+                    background: #f8fafc;
+                    color: #1e293b;
+                    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+                }
+
+                /* Hero Section */
+                .saima-about-hero {
+                    background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+                    padding: 120px 0 80px;
+                    position: relative;
+                }
+
+                .saima-about-hero-content {
+                    text-align: center;
+                    max-width: 800px;
+                    margin: 0 auto;
+                }
+
+                .saima-about-breadcrumb {
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    gap: 10px;
+                    margin-bottom: 2rem;
+                    font-size: 0.9rem;
+                    color: #64748b;
+                }
+
+                .saima-about-breadcrumb button {
+                    background: none;
+                    border: none;
+                    color: #2563eb;
+                    cursor: pointer;
+                    font-size: 0.9rem;
+                }
+
+                .saima-about-breadcrumb button:hover {
+                    text-decoration: underline;
+                }
+
+                .saima-about-title {
+                    font-size: 3.5rem;
+                    font-weight: 800;
+                    margin-bottom: 1.5rem;
+                    color: #1e293b;
+                    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+                    -webkit-background-clip: text;
+                    -webkit-text-fill-color: transparent;
+                    background-clip: text;
+                }
+
+                .saima-about-subtitle {
+                    font-size: 1.3rem;
+                    color: #475569;
+                    line-height: 1.6;
+                    max-width: 600px;
+                    margin: 0 auto;
+                }
+
+                .saima-about-hero-image {
+                    margin-top: 4rem;
+                    border-radius: 20px;
+                    overflow: hidden;
+                    box-shadow: 0 20px 40px rgba(37, 99, 235, 0.15);
+                    max-width: 1000px;
+                    margin-left: auto;
+                    margin-right: auto;
+                }
+
+                .saima-about-hero-image img {
+                    width: 100%;
+                    height: 400px;
+                    object-fit: cover;
+                }
+
+                /* Introduction Section */
+                .saima-about-intro {
+                    padding: 100px 0;
+                    background: white;
+                }
+
+                .saima-intro-content h2 {
+                    font-size: 2.5rem;
+                    font-weight: 700;
+                    margin-bottom: 2rem;
+                    color: #1e293b;
+                }
+
+                .saima-intro-content p {
+                    font-size: 1.1rem;
+                    color: #475569;
+                    line-height: 1.7;
+                    margin-bottom: 1.5rem;
+                }
+
+                .saima-intro-stats {
+                    display: flex;
+                    gap: 2rem;
+                    margin-top: 3rem;
+                }
+
+                .saima-intro-stat {
+                    text-align: center;
+                }
+
+                .saima-intro-stat h3 {
+                    font-size: 2.5rem;
+                    font-weight: 700;
+                    color: #2563eb;
+                    margin-bottom: 0.5rem;
+                }
+
+                .saima-intro-stat p {
+                    color: #64748b;
+                    font-size: 0.9rem;
+                    margin: 0;
+                }
+
+                .saima-intro-visual {
+                    position: relative;
+                }
+
+                .saima-intro-image {
+                    width: 100%;
+                    border-radius: 15px;
+                    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+                }
+
+                .saima-intro-badge {
+                    position: absolute;
+                    bottom: -20px;
+                    left: -20px;
+                    background: white;
+                    padding: 1.5rem;
+                    border-radius: 15px;
+                    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+                    border: 2px solid #2563eb;
+                }
+
+                .saima-intro-badge span {
+                    font-weight: 600;
+                    color: #2563eb;
+                    font-size: 1rem;
+                }
+
+                .saima-intro-badge p {
+                    margin: 0.5rem 0 0 0;
+                    font-size: 0.8rem;
+                    color: #64748b;
+                }
+
+                /* Mission & Vision Section */
+                .saima-mission-section {
+                    padding: 80px 0;
+                    background: #f8fafc;
+                }
+
+                .saima-mission-card, .saima-vision-card {
+                    background: white;
+                    padding: 3rem;
+                    border-radius: 20px;
+                    text-align: center;
+                    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+                    border: 1px solid #e2e8f0;
+                    height: 100%;
+                    transition: transform 0.3s ease;
+                }
+
+                .saima-mission-card:hover, .saima-vision-card:hover {
+                    transform: translateY(-5px);
+                }
+
+                .saima-mission-icon, .saima-vision-icon {
+                    font-size: 3rem;
+                    margin-bottom: 1.5rem;
+                }
+
+                .saima-mission-card h3, .saima-vision-card h3 {
+                    font-size: 1.8rem;
+                    font-weight: 600;
+                    margin-bottom: 1.5rem;
+                    color: #1e293b;
+                }
+
+                .saima-mission-card p, .saima-vision-card p {
+                    color: #475569;
+                    line-height: 1.6;
+                    font-size: 1.1rem;
+                }
+
+                /* Values Section */
+                .saima-values-section {
+                    padding: 100px 0;
+                    background: white;
+                }
+
+                .saima-section-header {
+                    text-align: center;
+                    margin-bottom: 4rem;
+                }
+
+                .saima-section-header h2 {
+                    font-size: 3rem;
+                    font-weight: 700;
+                    margin-bottom: 1rem;
+                    color: #1e293b;
+                }
+
+                .saima-section-header p {
+                    font-size: 1.2rem;
+                    color: #64748b;
+                    max-width: 600px;
+                    margin: 0 auto;
+                }
+
+                .saima-values-grid {
+                    display: grid;
+                    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+                    gap: 2rem;
+                }
+
+                .saima-value-card {
+                    background: #f8fafc;
+                    padding: 2.5rem;
+                    border-radius: 15px;
+                    text-align: center;
+                    transition: all 0.3s ease;
+                    border: 1px solid #e2e8f0;
+                }
+
+                .saima-value-card:hover {
+                    background: white;
+                    transform: translateY(-5px);
+                    box-shadow: 0 15px 30px rgba(37, 99, 235, 0.1);
+                    border-color: #2563eb;
+                }
+
+                .saima-value-icon {
+                    font-size: 2.5rem;
+                    margin-bottom: 1.5rem;
+                }
+
+                .saima-value-card h4 {
+                    font-size: 1.3rem;
+                    font-weight: 600;
+                    margin-bottom: 1rem;
+                    color: #1e293b;
+                }
+
+                .saima-value-card p {
+                    color: #64748b;
+                    line-height: 1.6;
+                }
+
+                /* Timeline Section */
+                .saima-timeline-section {
+                    padding: 100px 0;
+                    background: #f8fafc;
+                }
+
+                .saima-timeline {
+                    position: relative;
+                    max-width: 800px;
+                    margin: 0 auto;
+                }
+
+                .saima-timeline::before {
+                    content: '';
+                    position: absolute;
+                    left: 50%;
+                    top: 0;
+                    bottom: 0;
+                    width: 2px;
+                    background: #2563eb;
+                    transform: translateX(-50%);
+                }
+
+                .saima-timeline-item {
+                    display: flex;
+                    align-items: center;
+                    margin-bottom: 4rem;
+                    position: relative;
+                }
+
+                .saima-timeline-item:nth-child(odd) {
+                    flex-direction: row-reverse;
+                }
+
+                .saima-timeline-item:nth-child(odd) .saima-timeline-content {
+                    text-align: right;
+                    margin-right: 3rem;
+                    margin-left: 0;
+                }
+
+                .saima-timeline-year {
+                    background: #2563eb;
+                    color: white;
+                    padding: 1rem 1.5rem;
+                    border-radius: 25px;
+                    font-weight: 600;
+                    font-size: 1.1rem;
+                    z-index: 2;
+                    flex-shrink: 0;
+                }
+
+                .saima-timeline-content {
+                    background: white;
+                    padding: 2rem;
+                    border-radius: 15px;
+                    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+                    margin-left: 3rem;
+                    flex: 1;
+                }
+
+                .saima-timeline-content h4 {
+                    font-size: 1.3rem;
+                    font-weight: 600;
+                    margin-bottom: 0.5rem;
+                    color: #1e293b;
+                }
+
+                .saima-timeline-content p {
+                    color: #64748b;
+                    margin: 0;
+                }
+
+                /* Leadership Section */
+                .saima-leadership-section {
+                    padding: 100px 0;
+                    background: white;
+                }
+
+                .saima-leadership-grid {
+                    display: grid;
+                    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+                    gap: 2rem;
+                }
+
+                .saima-leader-card {
+                    background: white;
+                    border-radius: 15px;
+                    overflow: hidden;
+                    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+                    transition: transform 0.3s ease;
+                }
+
+                .saima-leader-card:hover {
+                    transform: translateY(-10px);
+                }
+
+                .saima-leader-image {
+                    position: relative;
+                    height: 300px;
+                    overflow: hidden;
+                }
+
+                .saima-leader-image img {
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                    transition: transform 0.3s ease;
+                }
+
+                .saima-leader-overlay {
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                    right: 0;
+                    bottom: 0;
+                    background: linear-gradient(135deg, rgba(37, 99, 235, 0.9) 0%, rgba(29, 78, 216, 0.9) 100%);
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    opacity: 0;
+                    transition: opacity 0.3s ease;
+                    padding: 2rem;
+                    color: white;
+                    text-align: center;
+                }
+
+                .saima-leader-card:hover .saima-leader-overlay {
+                    opacity: 1;
+                }
+
+                .saima-leader-card:hover .saima-leader-image img {
+                    transform: scale(1.1);
+                }
+
+                .saima-leader-info {
+                    padding: 1.5rem;
+                    text-align: center;
+                }
+
+                .saima-leader-info h4 {
+                    font-size: 1.2rem;
+                    font-weight: 600;
+                    margin-bottom: 0.5rem;
+                    color: #1e293b;
+                }
+
+                .saima-leader-position {
+                    color: #2563eb;
+                    font-weight: 500;
+                    margin: 0;
+                }
+
+                /* Awards Section */
+                .saima-awards-section {
+                    padding: 100px 0;
+                    background: #f8fafc;
+                }
+
+                .saima-awards-grid {
+                    display: grid;
+                    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+                    gap: 2rem;
+                }
+
+                .saima-award-card {
+                    background: white;
+                    padding: 2.5rem;
+                    border-radius: 15px;
+                    text-align: center;
+                    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+                    border: 1px solid #e2e8f0;
+                    transition: all 0.3s ease;
+                }
+
+                .saima-award-card:hover {
+                    transform: translateY(-5px);
+                    border-color: #2563eb;
+                    box-shadow: 0 15px 30px rgba(37, 99, 235, 0.1);
+                }
+
+                .saima-award-year {
+                    background: #2563eb;
+                    color: white;
+                    width: 60px;
+                    height: 60px;
+                    border-radius: 50%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    font-weight: 600;
+                    margin: 0 auto 1.5rem;
+                }
+
+                .saima-award-card h4 {
+                    font-size: 1.2rem;
+                    font-weight: 600;
+                    margin-bottom: 1rem;
+                    color: #1e293b;
+                }
+
+                .saima-award-card p {
+                    color: #64748b;
+                    margin: 0;
+                }
+
+                /* CTA Section */
+                .saima-about-cta {
+                    padding: 100px 0;
+                    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+                    color: white;
+                    text-align: center;
+                }
+
+                .saima-about-cta-content h2 {
+                    font-size: 3rem;
+                    font-weight: 700;
+                    margin-bottom: 1.5rem;
+                }
+
+                .saima-about-cta-content p {
+                    font-size: 1.2rem;
+                    margin-bottom: 3rem;
+                    opacity: 0.9;
+                    max-width: 600px;
+                    margin-left: auto;
+                    margin-right: auto;
+                }
+
+                .saima-about-cta-actions {
+                    display: flex;
+                    gap: 1.5rem;
+                    justify-content: center;
+                    flex-wrap: wrap;
+                }
+
+                .saima-btn {
+                    display: inline-flex;
+                    align-items: center;
+                    gap: 10px;
+                    padding: 16px 32px;
+                    border-radius: 12px;
+                    font-weight: 600;
+                    text-decoration: none;
+                    border: none;
+                    cursor: pointer;
+                    transition: all 0.3s ease;
+                    font-size: 1rem;
+                }
+
+                .saima-btn-primary {
+                    background: white;
+                    color: #2563eb;
+                }
+
+               .saima-btn.saima-btn-primary:hover  {
+                    background: #f8fafc;
+                    transform: translateY(-2px);
+                }
+
+                .saima-btn-secondary {
+                    background: transparent;
+                    color: white;
+                    border: 2px solid white;
+                }
+
+                .saima-btn-secondary:hover {
+                    background: white;
+                    color: #2563eb;
+                    transform: translateY(-2px);
+                }
+
+                /* Responsive Design */
+                @media (max-width: 768px) {
+                    .saima-about-title {
+                        font-size: 2.5rem;
+                    }
+
+                    .saima-about-subtitle {
+                        font-size: 1.1rem;
+                    }
+
+                    .saima-intro-stats {
+                        flex-direction: column;
+                        gap: 1rem;
+                    }
+
+                    .saima-timeline::before {
+                        left: 30px;
+                    }
+
+                    .saima-timeline-item {
+                        flex-direction: row !important;
+                        margin-left: 60px;
+                    }
+
+                    .saima-timeline-item .saima-timeline-content {
+                        text-align: left !important;
+                        margin-left: 0 !important;
+                        margin-right: 0 !important;
+                    }
+
+                    .saima-timeline-year {
+                        position: absolute;
+                        left: -75px;
+                    }
+
+                    .saima-about-cta-content h2 {
+                        font-size: 2.5rem;
+                    }
+
+                    .saima-about-cta-actions {
+                        flex-direction: column;
+                        align-items: center;
+                    }
+
+                    .saima-btn {
+                        width: 100%;
+                        max-width: 300px;
+                        justify-content: center;
+                    }
+                }
+
+                @media (max-width: 576px) {
+                    .saima-section-header h2 {
+                        font-size: 2.5rem;
+                    }
+
+                    .saima-values-grid {
+                        grid-template-columns: 1fr;
+                    }
+
+                    .saima-leadership-grid {
+                        grid-template-columns: 1fr;
+                    }
+
+                    .saima-awards-grid {
+                        grid-template-columns: 1fr;
+                    }
+                }
+    

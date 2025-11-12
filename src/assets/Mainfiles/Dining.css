@@ -1,0 +1,782 @@
+.saima-dining-page {
+    background: #f8fafc;
+    color: #1e293b;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    padding-top: 80px;
+}
+
+/* Hero Section */
+.saima-dining-hero {
+    background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+    padding: 60px 0 0;
+}
+
+.saima-dining-hero-content {
+    text-align: center;
+    max-width: 1000px;
+    margin: 0 auto 3rem;
+}
+
+.saima-dining-title {
+    font-size: 3.5rem;
+    font-weight: 800;
+    margin-bottom: 1.5rem;
+    color: #1e293b;
+    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.saima-dining-subtitle {
+    font-size: 1.3rem;
+    color: #475569;
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 0 auto 3rem;
+}
+
+.saima-dining-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 2rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.saima-dining-stat {
+    text-align: center;
+}
+
+.saima-dining-stat h3 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #2563eb;
+    margin-bottom: 0.5rem;
+}
+
+.saima-dining-stat p {
+    color: #64748b;
+    font-weight: 500;
+}
+
+.saima-dining-hero-image {
+    border-radius: 20px 20px 0 0;
+    overflow: hidden;
+    max-width: 1200px;
+    margin: 0 auto;
+    box-shadow: 0 20px 40px rgba(37, 99, 235, 0.15);
+}
+
+.saima-dining-hero-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+/* Section Header */
+.saima-section-header {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.saima-section-header h2 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: #1e293b;
+}
+
+.saima-section-header p {
+    font-size: 1.2rem;
+    color: #64748b;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Categories Section */
+.saima-categories-section {
+    padding: 100px 0;
+    background: white;
+}
+
+.saima-categories-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+}
+
+.saima-category-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e2e8f0;
+    transition: all 0.3s ease;
+}
+
+.saima-category-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(37, 99, 235, 0.15);
+}
+
+.saima-category-image {
+    position: relative;
+    height: 250px;
+    overflow: hidden;
+}
+
+.saima-category-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.saima-category-card:hover .saima-category-image img {
+    transform: scale(1.1);
+}
+
+.saima-category-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(37, 99, 235, 0.9) 0%, rgba(29, 78, 216, 0.9) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.saima-category-card:hover .saima-category-overlay {
+    opacity: 1;
+}
+
+.saima-category-badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: rgba(37, 99, 235, 0.9);
+    color: white;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.saima-price-badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: rgba(255, 255, 255, 0.9);
+    color: #2563eb;
+    padding: 6px 12px;
+    border-radius: 15px;
+    font-weight: 600;
+    font-size: 0.8rem;
+}
+
+.saima-category-info {
+    padding: 2rem;
+}
+
+.saima-category-info h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: #1e293b;
+}
+
+.saima-category-info p {
+    color: #64748b;
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+}
+
+.saima-category-details {
+    margin-bottom: 1.5rem;
+}
+
+.saima-category-floor {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+    color: #2563eb;
+    font-weight: 500;
+}
+
+.saima-category-restaurants strong {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #1e293b;
+}
+
+.saima-restaurants-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.saima-restaurant-tag {
+    background: #f1f5f9;
+    color: #475569;
+    padding: 4px 8px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    border: 1px solid #e2e8f0;
+}
+
+/* Buttons */
+.saima-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 24px;
+    border-radius: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 0.95rem;
+}
+
+.saima-btn-primary {
+    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+    color: white;
+    box-shadow: 0 4px 15px rgba(37, 99, 235, 0.3);
+}
+
+.saima-btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(37, 99, 235, 0.4);
+}
+
+.saima-btn-secondary {
+    background: white;
+    color: #2563eb;
+    border: 2px solid #2563eb;
+}
+
+.saima-btn-secondary:hover {
+    background: #2563eb;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.saima-btn-outline {
+    background: transparent;
+    color: #2563eb;
+    border: 2px solid #cbd5e1;
+}
+
+.saima-btn-outline:hover {
+    border-color: #2563eb;
+    background: rgba(37, 99, 235, 0.05);
+}
+
+.saima-btn-explore {
+    background: white;
+    color: #2563eb;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 25px;
+    font-weight: 600;
+}
+
+/* Food Court Section */
+.saima-foodcourt-section {
+    padding: 100px 0;
+    background: #f8fafc;
+}
+
+.saima-foodcourt-content h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: #1e293b;
+}
+
+.saima-foodcourt-content p {
+    font-size: 1.1rem;
+    color: #64748b;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+}
+
+.saima-foodcourt-features {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.saima-foodcourt-feature {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    color: #475569;
+}
+
+.saima-foodcourt-timing {
+    background: white;
+    padding: 1rem;
+    border-radius: 10px;
+    margin-bottom: 2rem;
+    border-left: 4px solid #2563eb;
+}
+
+.saima-foodcourt-actions {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.saima-foodcourt-visual {
+    position: relative;
+}
+
+.saima-foodcourt-image {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.saima-foodcourt-badge {
+    position: absolute;
+    bottom: -20px;
+    right: -20px;
+    background: white;
+    padding: 1.5rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    border: 2px solid #2563eb;
+}
+
+.saima-foodcourt-badge span {
+    font-weight: 600;
+    color: #2563eb;
+    font-size: 1rem;
+}
+
+.saima-foodcourt-badge p {
+    margin: 0.5rem 0 0 0;
+    font-size: 0.8rem;
+    color: #64748b;
+}
+
+/* Benefits Section */
+.saima-benefits-section {
+    padding: 100px 0;
+    background: white;
+}
+
+.saima-benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.saima-benefit-card {
+    background: white;
+    padding: 3rem 2rem;
+    border-radius: 20px;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.saima-benefit-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(37, 99, 235, 0.1);
+    border-color: #2563eb;
+}
+
+.saima-benefit-icon {
+    font-size: 3rem;
+    margin-bottom: 1.5rem;
+}
+
+.saima-benefit-card h3 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: #1e293b;
+}
+
+.saima-benefit-card p {
+    color: #64748b;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Featured Restaurants Section */
+.saima-featured-restaurants-section {
+    padding: 100px 0;
+    background: #f8fafc;
+}
+
+.saima-featured-restaurants-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.saima-featured-restaurant-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e2e8f0;
+    transition: all 0.3s ease;
+}
+
+.saima-featured-restaurant-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(37, 99, 235, 0.15);
+}
+
+.saima-featured-restaurant-image {
+    position: relative;
+    height: 200px;
+    overflow: hidden;
+}
+
+.saima-featured-restaurant-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.saima-featured-restaurant-rating {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: rgba(255, 255, 255, 0.9);
+    color: #2563eb;
+    padding: 6px 12px;
+    border-radius: 15px;
+    font-weight: 600;
+    font-size: 0.8rem;
+}
+
+.saima-featured-restaurant-content {
+    padding: 1.5rem;
+}
+
+.saima-restaurant-cuisine {
+    background: #f1f5f9;
+    color: #475569;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    display: inline-block;
+    margin-bottom: 1rem;
+}
+
+.saima-featured-restaurant-content h3 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: #1e293b;
+}
+
+.saima-featured-restaurant-content p {
+    color: #64748b;
+    margin-bottom: 1rem;
+    line-height: 1.5;
+}
+
+.saima-restaurant-details {
+    margin-bottom: 1.5rem;
+}
+
+.saima-restaurant-timing,
+.saima-restaurant-special {
+    color: #64748b;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+.saima-featured-restaurant-actions {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.saima-featured-restaurant-actions .saima-btn {
+    flex: 1;
+    justify-content: center;
+    padding: 10px 16px;
+    font-size: 0.9rem;
+}
+
+/* Offers Section */
+.saima-offers-section {
+    padding: 100px 0;
+    background: white;
+}
+
+.saima-offers-content {
+    text-align: center;
+}
+
+.saima-offers-content h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: #1e293b;
+}
+
+.saima-offers-content p {
+    font-size: 1.2rem;
+    color: #64748b;
+    margin-bottom: 3rem;
+}
+
+.saima-offers-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.saima-offer-card {
+    background: white;
+    padding: 2.5rem 2rem;
+    border-radius: 20px;
+    text-align: center;
+    border: 2px dashed #cbd5e1;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.saima-offer-card:hover {
+    transform: translateY(-5px);
+    border-color: #2563eb;
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.1);
+}
+
+.saima-offer-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.saima-offer-card h3 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: #1e293b;
+}
+
+.saima-offer-card p {
+    color: #64748b;
+    margin-bottom: 1.5rem;
+    line-height: 1.5;
+}
+
+.saima-offer-valid {
+    background: #2563eb;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+/* CTA Section */
+.saima-dining-cta {
+    padding: 100px 0;
+    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+    color: white;
+    text-align: center;
+}
+
+.saima-dining-cta-content h2 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: white;
+}
+
+.saima-dining-cta-content p {
+    font-size: 1.3rem;
+    margin-bottom: 2.5rem;
+    opacity: 0.9;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.6;
+}
+
+.saima-dining-cta-actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.saima-dining-cta-actions .saima-btn-primary {
+    background: white;
+    color: #2563eb;
+    box-shadow: 0 4px 15px rgba(255, 255, 255, 0.3);
+}
+
+.saima-dining-cta-actions .saima-btn-primary:hover {
+    background: linear-gradient(135deg, #2853b1 0%, #a2a39d 100%);
+    color: rgb(254, 254, 255);
+    box-shadow: 0 6px 20px rgba(16, 185, 129, 0.4);
+}
+
+.saima-dining-cta-actions .saima-btn-secondary {
+    background: transparent;
+    color: white;
+    border: 2px solid white;
+}
+
+.saima-dining-cta-actions .saima-btn-secondary:hover {
+    background: white;
+    color: #2563eb;
+    transform: translateY(-2px);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .saima-dining-title {
+        font-size: 2.5rem;
+    }
+
+    .saima-dining-subtitle {
+        font-size: 1.1rem;
+        padding: 0 1rem;
+    }
+
+    .saima-dining-stats {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+
+    .saima-dining-stat h3 {
+        font-size: 2rem;
+    }
+
+    .saima-section-header h2 {
+        font-size: 2.2rem;
+    }
+
+    .saima-categories-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .saima-benefits-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .saima-featured-restaurants-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .saima-offers-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .saima-foodcourt-actions {
+        flex-direction: column;
+    }
+
+    .saima-featured-restaurant-actions {
+        flex-direction: column;
+    }
+
+    .saima-dining-cta-actions {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .saima-dining-cta-content h2 {
+        font-size: 2.2rem;
+    }
+
+    .saima-dining-cta-content p {
+        font-size: 1.1rem;
+        padding: 0 1rem;
+    }
+
+    .saima-foodcourt-badge {
+        position: relative;
+        bottom: 0;
+        right: 0;
+        margin-top: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .saima-dining-title {
+        font-size: 2rem;
+    }
+
+    .saima-dining-stats {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
+
+    .saima-dining-stat h3 {
+        font-size: 1.5rem;
+    }
+
+    .saima-section-header h2 {
+        font-size: 1.8rem;
+    }
+
+    .saima-category-info {
+        padding: 1.5rem;
+    }
+
+    .saima-benefit-card {
+        padding: 2rem 1.5rem;
+    }
+
+    .saima-offer-card {
+        padding: 2rem 1.5rem;
+    }
+}
+
+/* Utility Classes */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -1rem;
+}
+
+.col-lg-6 {
+    flex: 0 0 50%;
+    max-width: 50%;
+    padding: 0 1rem;
+}
+
+.align-items-center {
+    align-items: center;
+}
+
+@media (max-width: 992px) {
+    .col-lg-6 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+    
+    .saima-foodcourt-content {
+        margin-bottom: 3rem;
+    }
+}

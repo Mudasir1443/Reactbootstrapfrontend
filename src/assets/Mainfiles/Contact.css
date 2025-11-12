@@ -1,0 +1,645 @@
+
+                .saima-contact-page {
+                    background: #f8fafc;
+                    color: #1e293b;
+                    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+                    padding-top: 80px;
+                }
+
+                /* Hero Section */
+                .saima-contact-hero {
+                    background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+                    padding: 60px 0 0;
+                }
+
+                .saima-contact-hero-content {
+                    text-align: center;
+                    max-width: 800px;
+                    margin: 0 auto 3rem;
+                }
+
+                .saima-contact-title {
+                    font-size: 3.5rem;
+                    font-weight: 800;
+                    margin-bottom: 1.5rem;
+                    color: #1e293b;
+                    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+                    -webkit-background-clip: text;
+                    -webkit-text-fill-color: transparent;
+                    background-clip: text;
+                }
+
+                .saima-contact-subtitle {
+                    font-size: 1.3rem;
+                    color: #475569;
+                    line-height: 1.6;
+                    max-width: 600px;
+                    margin: 0 auto;
+                }
+
+                .saima-contact-hero-image {
+                    border-radius: 20px 20px 0 0;
+                    overflow: hidden;
+                    max-width: 1200px;
+                    margin: 0 auto;
+                    box-shadow: 0 20px 40px rgba(37, 99, 235, 0.15);
+                }
+
+                .saima-contact-hero-image img {
+                    width: 100%;
+                    height: 300px;
+                    object-fit: cover;
+                }
+
+                /* Contact Information Section */
+                .saima-contact-info-section {
+                    padding: 100px 0;
+                    background: white;
+                }
+
+                .saima-section-header {
+                    text-align: center;
+                    margin-bottom: 4rem;
+                }
+
+                .saima-section-header h2 {
+                    font-size: 3rem;
+                    font-weight: 700;
+                    margin-bottom: 1rem;
+                    color: #1e293b;
+                }
+
+                .saima-section-header p {
+                    font-size: 1.2rem;
+                    color: #64748b;
+                    max-width: 600px;
+                    margin: 0 auto;
+                }
+
+                .saima-contact-info-grid {
+                    display: grid;
+                    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+                    gap: 2rem;
+                }
+
+                .saima-contact-info-card {
+                    background: #f8fafc;
+                    padding: 3rem 2rem;
+                    border-radius: 20px;
+                    text-align: center;
+                    transition: all 0.3s ease;
+                    border: 1px solid #e2e8f0;
+                }
+
+                .saima-contact-info-card:hover {
+                    transform: translateY(-5px);
+                    background: white;
+                    box-shadow: 0 20px 40px rgba(37, 99, 235, 0.1);
+                    border-color: #2563eb;
+                }
+
+                .saima-contact-icon {
+                    font-size: 3rem;
+                    margin-bottom: 1.5rem;
+                }
+
+                .saima-contact-info-card h3 {
+                    font-size: 1.5rem;
+                    font-weight: 600;
+                    margin-bottom: 1.5rem;
+                    color: #1e293b;
+                }
+
+                .saima-contact-details p {
+                    color: #64748b;
+                    margin-bottom: 0.5rem;
+                    line-height: 1.5;
+                }
+
+                .saima-contact-link {
+                    display: inline-block;
+                    margin-top: 1.5rem;
+                    color: #2563eb;
+                    font-weight: 600;
+                    text-decoration: none;
+                    transition: color 0.3s ease;
+                }
+
+                .saima-contact-link:hover {
+                    color: #1d4ed8;
+                    text-decoration: underline;
+                }
+
+                /* Contact Form Section */
+                .saima-contact-form-section {
+                    padding: 100px 0;
+                    background: #f8fafc;
+                }
+
+                .saima-contact-form-container {
+                    background: white;
+                    padding: 3rem;
+                    border-radius: 20px;
+                    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+                    border: 1px solid #e2e8f0;
+                }
+
+                .saima-contact-form-container h2 {
+                    font-size: 2.2rem;
+                    font-weight: 700;
+                    margin-bottom: 1rem;
+                    color: #1e293b;
+                }
+
+                .saima-contact-form-container > p {
+                    color: #64748b;
+                    margin-bottom: 2.5rem;
+                    font-size: 1.1rem;
+                }
+
+                .saima-form-group {
+                    margin-bottom: 1.5rem;
+                }
+
+                .saima-form-group label {
+                    display: block;
+                    margin-bottom: 0.5rem;
+                    font-weight: 600;
+                    color: #374151;
+                }
+
+                .saima-form-group input,
+                .saima-form-group select,
+                .saima-form-group textarea {
+                    width: 100%;
+                    padding: 1rem;
+                    border: 2px solid #e2e8f0;
+                    border-radius: 10px;
+                    font-size: 1rem;
+                    transition: all 0.3s ease;
+                    background: white;
+                }
+
+                .saima-form-group input:focus,
+                .saima-form-group select:focus,
+                .saima-form-group textarea:focus {
+                    outline: none;
+                    border-color: #2563eb;
+                    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+                }
+
+                .saima-form-group textarea {
+                    resize: vertical;
+                    min-height: 120px;
+                }
+
+                .saima-btn {
+                    display: inline-flex;
+                    align-items: center;
+                    gap: 10px;
+                    padding: 1rem 2rem;
+                    border-radius: 12px;
+                    font-weight: 600;
+                    text-decoration: none;
+                    border: none;
+                    cursor: pointer;
+                    transition: all 0.3s ease;
+                    font-size: 1rem;
+                }
+
+                .saima-btn-primary {
+                    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+                    color: rgb(16, 1, 1);
+                    box-shadow: 0 4px 15px rgba(37, 99, 235, 0.3);
+                }
+
+               .saima-btn.saima-btn-primary:hover {
+     background: linear-gradient(135deg, #2853b1 0%, #a2a39d 100%);
+    color: rgb(254, 254, 255);
+    box-shadow: 0 6px 20px rgba(16, 185, 129, 0.4);
+}
+
+
+                .saima-btn-secondary {
+                    background: white;
+                    color: #2563eb;
+                    border: 2px solid #2563eb;
+                }
+
+                .saima-btn-secondary:hover {
+                    background: #2563eb;
+                    color: white;
+                    transform: translateY(-2px);
+                }
+
+                .saima-btn-submit {
+                    width: 100%;
+                    justify-content: center;
+                    margin-top: 1rem;
+                }
+
+                .saima-btn:disabled {
+                    opacity: 0.7;
+                    cursor: not-allowed;
+                    transform: none !important;
+                }
+
+                .saima-loading-spinner {
+                    width: 16px;
+                    height: 16px;
+                    border: 2px solid transparent;
+                    border-top: 2px solid white;
+                    border-radius: 50%;
+                    animation: spin 1s linear infinite;
+                }
+
+                @keyframes spin {
+                    0% { transform: rotate(0deg); }
+                    100% { transform: rotate(360deg); }
+                }
+
+                .saima-form-success {
+                    text-align: center;
+                    padding: 3rem 2rem;
+                }
+
+                .saima-success-icon {
+                    width: 60px;
+                    height: 60px;
+                    background: #10b981;
+                    color: white;
+                    border-radius: 50%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    font-size: 1.5rem;
+                    font-weight: bold;
+                    margin: 0 auto 1.5rem;
+                }
+
+                .saima-form-success h3 {
+                    font-size: 1.8rem;
+                    font-weight: 700;
+                    margin-bottom: 1rem;
+                    color: #1e293b;
+                }
+
+                .saima-form-success p {
+                    color: #64748b;
+                    margin-bottom: 2rem;
+                    font-size: 1.1rem;
+                }
+
+                /* Map Container */
+                .saima-map-container {
+                    background: white;
+                    padding: 2rem;
+                    border-radius: 20px;
+                    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+                    border: 1px solid #e2e8f0;
+                    height: fit-content;
+                }
+
+                .saima-map-container h3 {
+                    font-size: 1.5rem;
+                    font-weight: 600;
+                    margin-bottom: 1.5rem;
+                    color: #1e293b;
+                }
+
+                .saima-map-placeholder {
+                    position: relative;
+                    border-radius: 15px;
+                    overflow: hidden;
+                    margin-bottom: 1.5rem;
+                }
+
+                .saima-map-placeholder img {
+                    width: 100%;
+                    height: 250px;
+                    object-fit: cover;
+                }
+
+                .saima-map-overlay {
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                    right: 0;
+                    bottom: 0;
+                    background: linear-gradient(135deg, rgba(37, 99, 235, 0.9) 0%, rgba(29, 78, 216, 0.9) 100%);
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    justify-content: center;
+                    color: white;
+                    text-align: center;
+                    padding: 2rem;
+                }
+
+                .saima-map-overlay h4 {
+                    font-size: 1.5rem;
+                    font-weight: 700;
+                    margin-bottom: 0.5rem;
+                }
+
+                .saima-map-overlay p {
+                    margin-bottom: 0.5rem;
+                    opacity: 0.9;
+                }
+
+                .saima-map-info {
+                    background: #f8fafc;
+                    padding: 1.5rem;
+                    border-radius: 15px;
+                }
+
+                .saima-map-info h4 {
+                    font-size: 1.2rem;
+                    font-weight: 600;
+                    margin-bottom: 1rem;
+                    color: #1e293b;
+                }
+
+                .saima-map-info ul {
+                    list-style: none;
+                    padding: 0;
+                    margin: 0;
+                }
+
+                .saima-map-info li {
+                    padding: 0.5rem 0;
+                    color: #64748b;
+                    border-bottom: 1px solid #e2e8f0;
+                }
+
+                .saima-map-info li:last-child {
+                    border-bottom: none;
+                }
+
+                /* Departments Section */
+                .saima-departments-section {
+                    padding: 100px 0;
+                    background: white;
+                }
+
+                .saima-departments-grid {
+                    display: grid;
+                    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+                    gap: 2rem;
+                }
+
+                .saima-department-card {
+                    background: #f8fafc;
+                    padding: 2.5rem;
+                    border-radius: 15px;
+                    transition: all 0.3s ease;
+                    border: 1px solid #e2e8f0;
+                }
+
+                .saima-department-card:hover {
+                    transform: translateY(-5px);
+                    background: white;
+                    box-shadow: 0 15px 30px rgba(37, 99, 235, 0.1);
+                    border-color: #2563eb;
+                }
+
+                .saima-department-card h3 {
+                    font-size: 1.3rem;
+                    font-weight: 600;
+                    margin-bottom: 1rem;
+                    color: #1e293b;
+                }
+
+                .saima-dept-description {
+                    color: #64748b;
+                    margin-bottom: 1.5rem;
+                    line-height: 1.5;
+                }
+
+                .saima-dept-contact {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 0.75rem;
+                }
+
+                .saima-dept-email,
+                .saima-dept-phone {
+                    display: flex;
+                    align-items: center;
+                    gap: 0.75rem;
+                }
+
+                .saima-dept-email a,
+                .saima-dept-phone a {
+                    color: #2563eb;
+                    text-decoration: none;
+                    transition: color 0.3s ease;
+                }
+
+                .saima-dept-email a:hover,
+                .saima-dept-phone a:hover {
+                    color: #1d4ed8;
+                    text-decoration: underline;
+                }
+
+                /* FAQ Section */
+                .saima-faq-section {
+                    padding: 100px 0;
+                    background: #f8fafc;
+                }
+
+                .saima-faq-grid {
+                    display: grid;
+                    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+                    gap: 2rem;
+                    margin-bottom: 3rem;
+                }
+
+                .saima-faq-item {
+                    background: white;
+                    padding: 2rem;
+                    border-radius: 15px;
+                    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+                    border: 1px solid #e2e8f0;
+                }
+
+                .saima-faq-item h4 {
+                    font-size: 1.2rem;
+                    font-weight: 600;
+                    margin-bottom: 1rem;
+                    color: #1e293b;
+                }
+
+                .saima-faq-item p {
+                    color: #64748b;
+                    line-height: 1.6;
+                    margin: 0;
+                }
+
+                .saima-faq-cta {
+                    text-align: center;
+                    background: white;
+                    padding: 2rem;
+                    border-radius: 15px;
+                    border: 1px solid #e2e8f0;
+                }
+
+                .saima-faq-cta p {
+                    margin: 0;
+                    color: #64748b;
+                }
+
+                .saima-faq-cta button {
+                    background: none;
+                    border: none;
+                    color: #2563eb;
+                    font-weight: 600;
+                    cursor: pointer;
+                    text-decoration: underline;
+                }
+
+                .saima-faq-cta button:hover {
+                    color: #1d4ed8;
+                }
+
+                /* Why Visit Us Section */
+                .saima-why-visit-section {
+                    padding: 100px 0;
+                    background: white;
+                }
+
+                .saima-why-visit-grid {
+                    display: grid;
+                    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+                    gap: 2rem;
+                    margin-bottom: 4rem;
+                }
+
+                .saima-why-visit-card {
+                    background: #f8fafc;
+                    padding: 3rem 2rem;
+                    border-radius: 20px;
+                    text-align: center;
+                    transition: all 0.3s ease;
+                    border: 1px solid #e2e8f0;
+                }
+
+                .saima-why-visit-card:hover {
+                    transform: translateY(-5px);
+                    background: white;
+                    box-shadow: 0 20px 40px rgba(37, 99, 235, 0.1);
+                    border-color: #2563eb;
+                }
+
+                .saima-why-visit-icon {
+                    font-size: 3rem;
+                    margin-bottom: 1.5rem;
+                }
+
+                .saima-why-visit-card h3 {
+                    font-size: 1.3rem;
+                    font-weight: 600;
+                    margin-bottom: 1rem;
+                    color: #1e293b;
+                }
+
+                .saima-why-visit-card p {
+                    color: #64748b;
+                    line-height: 1.6;
+                    margin: 0;
+                }
+
+                .saima-why-visit-cta {
+                    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+                    color: white;
+                    padding: 4rem 2rem;
+                    border-radius: 20px;
+                    text-align: center;
+                }
+
+                .saima-why-visit-content h3 {
+                    font-size: 2.2rem;
+                    font-weight: 700;
+                    margin-bottom: 1rem;
+                }
+
+                .saima-why-visit-content p {
+                    font-size: 1.2rem;
+                    margin-bottom: 2.5rem;
+                    opacity: 0.9;
+                    max-width: 600px;
+                    margin-left: auto;
+                    margin-right: auto;
+                }
+
+                .saima-why-visit-actions {
+                    display: flex;
+                    gap: 1.5rem;
+                    justify-content: center;
+                    flex-wrap: wrap;
+                }
+
+                /* Responsive Design */
+                @media (max-width: 768px) {
+                    .saima-contact-page {
+                        padding-top: 70px;
+                    }
+
+                    .saima-contact-title {
+                        font-size: 2.5rem;
+                    }
+
+                    .saima-contact-subtitle {
+                        font-size: 1.1rem;
+                    }
+
+                    .saima-section-header h2 {
+                        font-size: 2.5rem;
+                    }
+
+                    .saima-contact-form-container {
+                        padding: 2rem;
+                    }
+
+                    .saima-why-visit-content h3 {
+                        font-size: 1.8rem;
+                    }
+
+                    .saima-why-visit-actions {
+                        flex-direction: column;
+                        align-items: center;
+                    }
+
+                    .saima-btn {
+                        width: 100%;
+                        max-width: 300px;
+                        justify-content: center;
+                    }
+                }
+
+                @media (max-width: 576px) {
+                    .saima-contact-info-grid {
+                        grid-template-columns: 1fr;
+                    }
+
+                    .saima-departments-grid {
+                        grid-template-columns: 1fr;
+                    }
+
+                    .saima-faq-grid {
+                        grid-template-columns: 1fr;
+                    }
+
+                    .saima-why-visit-grid {
+                        grid-template-columns: 1fr;
+                    }
+
+                    .saima-contact-form-container {
+                        padding: 1.5rem;
+                    }
+
+                    .saima-why-visit-cta {
+                        padding: 3rem 1.5rem;
+                    }
+                }
+        

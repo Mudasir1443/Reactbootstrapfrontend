@@ -1,0 +1,602 @@
+
+                .saima-shopping-page {
+                    background: #f8fafc;
+                    color: #1e293b;
+                    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+                    padding-top: 80px;
+                }
+
+                /* Hero Section */
+                .saima-shopping-hero {
+                    background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+                    padding: 60px 0 0;
+                }
+
+                .saima-shopping-hero-content {
+                    text-align: center;
+                    max-width: 1000px;
+                    margin: 0 auto 3rem;
+                }
+
+                .saima-shopping-title {
+                    font-size: 3.5rem;
+                    font-weight: 800;
+                    margin-bottom: 1.5rem;
+                    color: #1e293b;
+                    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+                    -webkit-background-clip: text;
+                    -webkit-text-fill-color: transparent;
+                    background-clip: text;
+                }
+
+                .saima-shopping-subtitle {
+                    font-size: 1.3rem;
+                    color: #475569;
+                    line-height: 1.6;
+                    max-width: 800px;
+                    margin: 0 auto 3rem;
+                }
+
+                .saima-shopping-stats {
+                    display: grid;
+                    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+                    gap: 2rem;
+                    max-width: 600px;
+                    margin: 0 auto;
+                }
+
+                .saima-shopping-stat {
+                    text-align: center;
+                }
+
+                .saima-shopping-stat h3 {
+                    font-size: 2.5rem;
+                    font-weight: 700;
+                    color: #2563eb;
+                    margin-bottom: 0.5rem;
+                }
+
+                .saima-shopping-stat p {
+                    color: #64748b;
+                    font-weight: 500;
+                }
+
+                .saima-shopping-hero-image {
+                    border-radius: 20px 20px 0 0;
+                    overflow: hidden;
+                    max-width: 1200px;
+                    margin: 0 auto;
+                    box-shadow: 0 20px 40px rgba(37, 99, 235, 0.15);
+                }
+
+                .saima-shopping-hero-image img {
+                    width: 100%;
+                    height: 400px;
+                    object-fit: cover;
+                }
+
+                /* Section Header */
+                .saima-section-header {
+                    text-align: center;
+                    margin-bottom: 4rem;
+                }
+
+                .saima-section-header h2 {
+                    font-size: 3rem;
+                    font-weight: 700;
+                    margin-bottom: 1rem;
+                    color: #1e293b;
+                }
+
+                .saima-section-header p {
+                    font-size: 1.2rem;
+                    color: #64748b;
+                    max-width: 600px;
+                    margin: 0 auto;
+                }
+
+                /* Categories Section */
+                .saima-categories-section {
+                    padding: 100px 0;
+                    background: white;
+                }
+
+                .saima-categories-grid {
+                    display: grid;
+                    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+                    gap: 2rem;
+                }
+
+                .saima-category-card {
+                    background: white;
+                    border-radius: 20px;
+                    overflow: hidden;
+                    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+                    border: 1px solid #e2e8f0;
+                    transition: all 0.3s ease;
+                }
+
+                .saima-category-card:hover {
+                    transform: translateY(-10px);
+                    box-shadow: 0 20px 40px rgba(37, 99, 235, 0.15);
+                }
+
+                .saima-category-image {
+                    position: relative;
+                    height: 250px;
+                    overflow: hidden;
+                }
+
+                .saima-category-image img {
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                    transition: transform 0.3s ease;
+                }
+
+                .saima-category-card:hover .saima-category-image img {
+                    transform: scale(1.1);
+                }
+
+                .saima-category-overlay {
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                    right: 0;
+                    bottom: 0;
+                    background: linear-gradient(135deg, rgba(37, 99, 235, 0.9) 0%, rgba(29, 78, 216, 0.9) 100%);
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    opacity: 0;
+                    transition: opacity 0.3s ease;
+                }
+
+                .saima-category-card:hover .saima-category-overlay {
+                    opacity: 1;
+                }
+
+                .saima-category-badge {
+                    position: absolute;
+                    top: 15px;
+                    right: 15px;
+                    background: rgba(37, 99, 235, 0.9);
+                    color: white;
+                    padding: 8px 16px;
+                    border-radius: 20px;
+                    font-weight: 600;
+                    font-size: 0.9rem;
+                }
+
+                .saima-category-info {
+                    padding: 2rem;
+                }
+
+                .saima-category-info h3 {
+                    font-size: 1.5rem;
+                    font-weight: 600;
+                    margin-bottom: 1rem;
+                    color: #1e293b;
+                }
+
+                .saima-category-info p {
+                    color: #64748b;
+                    margin-bottom: 1.5rem;
+                    line-height: 1.6;
+                }
+
+                .saima-category-details {
+                    margin-bottom: 1.5rem;
+                }
+
+                .saima-category-floor {
+                    display: flex;
+                    align-items: center;
+                    gap: 0.5rem;
+                    margin-bottom: 1rem;
+                    color: #2563eb;
+                    font-weight: 500;
+                }
+
+                .saima-category-brands strong {
+                    display: block;
+                    margin-bottom: 0.5rem;
+                    color: #1e293b;
+                }
+
+                .saima-brands-list {
+                    display: flex;
+                    flex-wrap: wrap;
+                    gap: 0.5rem;
+                }
+
+                .saima-brand-tag {
+                    background: #f1f5f9;
+                    color: #475569;
+                    padding: 4px 8px;
+                    border-radius: 8px;
+                    font-size: 0.8rem;
+                    font-weight: 500;
+                }
+
+                /* Buttons */
+                .saima-btn {
+                    display: inline-flex;
+                    align-items: center;
+                    gap: 10px;
+                    padding: 12px 24px;
+                    border-radius: 12px;
+                    font-weight: 600;
+                    text-decoration: none;
+                    border: none;
+                    cursor: pointer;
+                    transition: all 0.3s ease;
+                    font-size: 0.95rem;
+                }
+
+                .saima-btn-primary {
+                    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+                    color: white;
+                    box-shadow: 0 4px 15px rgba(37, 99, 235, 0.3);
+                }
+
+                .saima-btn-primary:hover {
+                    transform: translateY(-2px);
+                    box-shadow: 0 6px 20px rgba(37, 99, 235, 0.4);
+                }
+
+                .saima-btn-secondary {
+                    background: white;
+                    color: #2563eb;
+                    border: 2px solid #2563eb;
+                }
+
+                .saima-btn-secondary:hover {
+                    background: #2563eb;
+                    color: white;
+                    transform: translateY(-2px);
+                }
+
+                .saima-btn-outline {
+                    background: transparent;
+                    color: #2563eb;
+                    border: 2px solid #cbd5e1;
+                }
+
+                .saima-btn-outline:hover {
+                    border-color: #2563eb;
+                    background: rgba(37, 99, 235, 0.05);
+                }
+
+                .saima-btn-explore {
+                    background: white;
+                    color: #2563eb;
+                    border: none;
+                    padding: 12px 24px;
+                    border-radius: 25px;
+                    font-weight: 600;
+                }
+
+                /* Benefits Section */
+                .saima-benefits-section {
+                    padding: 100px 0;
+                    background: #f8fafc;
+                }
+
+                .saima-benefits-grid {
+                    display: grid;
+                    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+                    gap: 2rem;
+                }
+
+                .saima-benefit-card {
+                    background: white;
+                    padding: 3rem 2rem;
+                    border-radius: 20px;
+                    text-align: center;
+                    transition: all 0.3s ease;
+                    border: 1px solid #e2e8f0;
+                }
+
+                .saima-benefit-card:hover {
+                    transform: translateY(-5px);
+                    box-shadow: 0 15px 30px rgba(37, 99, 235, 0.1);
+                    border-color: #2563eb;
+                }
+
+                .saima-benefit-icon {
+                    font-size: 3rem;
+                    margin-bottom: 1.5rem;
+                }
+
+                .saima-benefit-card h3 {
+                    font-size: 1.3rem;
+                    font-weight: 600;
+                    margin-bottom: 1rem;
+                    color: #1e293b;
+                }
+
+                .saima-benefit-card p {
+                    color: #64748b;
+                    line-height: 1.6;
+                    margin: 0;
+                }
+
+                /* Featured Stores Section */
+                .saima-featured-stores-section {
+                    padding: 100px 0;
+                    background: white;
+                }
+
+                .saima-featured-stores-grid {
+                    display: grid;
+                    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+                    gap: 2rem;
+                }
+
+                .saima-featured-store-card {
+                    background: white;
+                    border-radius: 20px;
+                    overflow: hidden;
+                    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+                    border: 1px solid #e2e8f0;
+                    transition: all 0.3s ease;
+                }
+
+                .saima-featured-store-card:hover {
+                    transform: translateY(-5px);
+                    box-shadow: 0 15px 40px rgba(37, 99, 235, 0.15);
+                }
+
+                .saima-featured-store-image {
+                    position: relative;
+                    height: 200px;
+                    overflow: hidden;
+                }
+
+                .saima-featured-store-image img {
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                }
+
+                .saima-featured-store-badge {
+                    position: absolute;
+                    top: 15px;
+                    right: 15px;
+                    background: #dc2626;
+                    color: white;
+                    padding: 6px 12px;
+                    border-radius: 15px;
+                    font-weight: 600;
+                    font-size: 0.8rem;
+                }
+
+                .saima-featured-store-content {
+                    padding: 1.5rem;
+                }
+
+                .saima-store-category {
+                    background: #f1f5f9;
+                    color: #475569;
+                    padding: 4px 12px;
+                    border-radius: 12px;
+                    font-size: 0.8rem;
+                    font-weight: 500;
+                    display: inline-block;
+                    margin-bottom: 1rem;
+                }
+
+                .saima-featured-store-content h3 {
+                    font-size: 1.3rem;
+                    font-weight: 600;
+                    margin-bottom: 0.5rem;
+                    color: #1e293b;
+                }
+
+                .saima-featured-store-content p {
+                    color: #64748b;
+                    margin-bottom: 1rem;
+                    line-height: 1.5;
+                }
+
+                .saima-store-timing {
+                    color: #64748b;
+                    font-size: 0.9rem;
+                    margin-bottom: 1.5rem;
+                }
+
+                .saima-featured-store-actions {
+                    display: flex;
+                    gap: 0.5rem;
+                }
+
+                .saima-featured-store-actions .saima-btn {
+                    flex: 1;
+                    justify-content: center;
+                    padding: 10px 16px;
+                    font-size: 0.9rem;
+                }
+
+                /* Shopping Guide Section */
+                .saima-shopping-guide-section {
+                    padding: 100px 0;
+                    background: #f8fafc;
+                }
+
+                .saima-shopping-guide-content h2 {
+                    font-size: 2.5rem;
+                    font-weight: 700;
+                    margin-bottom: 1.5rem;
+                    color: #1e293b;
+                }
+
+                .saima-shopping-guide-content p {
+                    font-size: 1.1rem;
+                    color: #64748b;
+                    line-height: 1.6;
+                    margin-bottom: 2.5rem;
+                }
+
+                .saima-guide-features {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 1.5rem;
+                    margin-bottom: 2.5rem;
+                }
+
+                .saima-guide-feature {
+                    display: flex;
+                    align-items: flex-start;
+                    gap: 1rem;
+                }
+
+                .saima-guide-feature span {
+                    font-size: 1.5rem;
+                    margin-top: 0.25rem;
+                }
+
+                .saima-guide-feature strong {
+                    display: block;
+                    margin-bottom: 0.25rem;
+                    color: #1e293b;
+                }
+
+                .saima-guide-feature p {
+                    margin: 0;
+                    color: #64748b;
+                    font-size: 0.95rem;
+                }
+
+                .saima-shopping-guide-actions {
+                    display: flex;
+                    gap: 1rem;
+                    flex-wrap: wrap;
+                }
+
+                .saima-shopping-guide-visual {
+                    position: relative;
+                }
+
+                .saima-guide-image {
+                    width: 100%;
+                    border-radius: 15px;
+                    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+                }
+
+                .saima-guide-badge {
+                    position: absolute;
+                    bottom: -20px;
+                    left: -20px;
+                    background: white;
+                    padding: 1.5rem;
+                    border-radius: 15px;
+                    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+                    border: 2px solid #2563eb;
+                }
+
+                .saima-guide-badge span {
+                    font-weight: 600;
+                    color: #2563eb;
+                    font-size: 1rem;
+                }
+
+                .saima-guide-badge p {
+                    margin: 0.5rem 0 0 0;
+                    font-size: 0.8rem;
+                    color: #64748b;
+                }
+
+                /* CTA Section */
+                .saima-shopping-cta {
+                    padding: 100px 0;
+                    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+                    color: white;
+                    text-align: center;
+                }
+
+                .saima-shopping-cta-content h2 {
+                    font-size: 3rem;
+                    font-weight: 700;
+                    margin-bottom: 1.5rem;
+                }
+
+                .saima-shopping-cta-content p {
+                    font-size: 1.2rem;
+                    margin-bottom: 3rem;
+                    opacity: 0.9;
+                    max-width: 600px;
+                    margin-left: auto;
+                    margin-right: auto;
+                }
+
+                .saima-shopping-cta-actions {
+                    display: flex;
+                    gap: 1.5rem;
+                    justify-content: center;
+                    flex-wrap: wrap;
+                }
+
+                /* Responsive Design */
+                @media (max-width: 768px) {
+                    .saima-shopping-page {
+                        padding-top: 70px;
+                    }
+
+                    .saima-shopping-title {
+                        font-size: 2.5rem;
+                    }
+
+                    .saima-shopping-subtitle {
+                        font-size: 1.1rem;
+                    }
+
+                    .saima-section-header h2 {
+                        font-size: 2.5rem;
+                    }
+
+                    .saima-categories-grid {
+                        grid-template-columns: 1fr;
+                    }
+
+                    .saima-shopping-stats {
+                        grid-template-columns: repeat(2, 1fr);
+                    }
+
+                    .saima-shopping-guide-actions {
+                        flex-direction: column;
+                    }
+
+                    .saima-shopping-cta-actions {
+                        flex-direction: column;
+                        align-items: center;
+                    }
+
+                    .saima-btn {
+                        width: 100%;
+                        max-width: 300px;
+                        justify-content: center;
+                    }
+                }
+
+                @media (max-width: 576px) {
+                    .saima-benefits-grid {
+                        grid-template-columns: 1fr;
+                    }
+
+                    .saima-featured-stores-grid {
+                        grid-template-columns: 1fr;
+                    }
+
+                    .saima-shopping-stats {
+                        grid-template-columns: 1fr;
+                    }
+
+                    .saima-guide-badge {
+                        position: relative;
+                        bottom: auto;
+                        left: auto;
+                        margin-top: 1rem;
+                    }
+                }
+      
